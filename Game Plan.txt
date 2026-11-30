@@ -1,0 +1,18 @@
+Project goal
+Build a simple event-booking website with HTML, PHP, and MySQL. Users sign in, browse events, make bookings, and cancel their own bookings. Each event has a set capacity.
+
+Steps
+1. Choose the events. Pick an event theme and add exactly five sample events. Add a few useful details, such as a date and location.
+2. Prepare sample data. Add sample user accounts and the five events to the database. Users do not need to register, and administrators do not need to add events through the website.
+3. Write the use case. Describe one user's booking journey from their point of view. Include a successful outcome and at least one unsuccessful outcome; leave out technical design details.
+4. Design the system. Draw an architecture diagram showing how the browser, PHP server, and database exchange requests and data.
+5. Design the database. Create a multi-table design, describe its entities and fields, and draw an ER diagram. Explain the primary and foreign keys and how the design supports the use case.
+6. Build the website. Use HTML, PHP, and SQL to provide these features:
+   Sign users in and validate their credentials; a password-reset feature is not required.
+   Show events with available places, and hide events that are full.
+   Let a signed-in user book an event.
+   Show that user's bookings and let them cancel a booking.
+   Hash passwords and use prepared statements to help protect against SQL injection.
+7. Test the website. Check the use case and each required feature. Show that the pages and database produce the expected results; include a few screenshots if useful.
+8. Discuss data management. In the report, cover technical, legal, and ethical issues involved in storing personal data, including what would matter if the site were deployed.
+9. Write the report and prepare submission. Use the sections above. Briefly explain how HTML, PHP, and SQL work together, with a few small code examples. Zip the project code and include an exported .sql database file.
