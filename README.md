@@ -56,4 +56,4 @@ The password is stored as a PHP password hash in `database.sql`. This simple dem
 
 Use HTTPS and a maintained PHP/MySQL host. Configure the web server to expose the PHP application pages, while keeping the SQL export, this README, the report, and repository metadata outside the public document root. Set `DB_*` variables in the server’s protected environment and use a database account limited to the permissions the application needs. The application uses prepared statements, session cookies marked HttpOnly and SameSite, regenerated session IDs after login, CSRF tokens on state-changing requests, and escaped HTML output.
 
-See [`report/Report.md`](report/Report.md) for the use case, architecture and data diagrams, implementation notes, test evidence, and personal-data discussion.
+See [`3602723 Event Booking Website PHP.pdf`](3602723 Event Booking Website PHP.pdf) for the use case, architecture and data diagrams, implementation notes, test evidence, and personal-data discussion.
